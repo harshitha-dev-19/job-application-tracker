@@ -1,0 +1,27 @@
+[
+    {
+        "company": "dell",
+        "role": "data science",
+        "status": "interview"
+    },
+    {
+        "company": "deloitte",
+        "role": "data sciene",
+        "status": "offer"
+    },
+    {
+        "company": "ncc",
+        "role": "dev",
+        "status": "Rejected"
+    },
+    {
+        "company": "google",
+        "role": "data analyst",
+        "status": "Applied"
+    },
+    {
+        "company": "azure",
+        "role": "cloud computing",
+        "status": "Applied"
+    }
+]
